@@ -1,0 +1,168 @@
+{
+  "milestones": [
+    "Week 1 (Days 1-7) - Foundations: Set up Python environment and master variables, data types, conditionals, loops, and functions by building a CLI calculator and number guessing game",
+    "Week 2 (Days 8-14) - Core Data Structures: Master strings, lists, tuples, sets, and dictionaries to manipulate complex data and build a fully functional CLI To-Do List Manager",
+    "Week 3 (Days 15-21) - Intermediate Python & OOP: Learn error handling, file operations, modules, and Object-Oriented Programming by building a Personal Expense Tracker that saves data persistently",
+    "Week 4 (Days 22-28) - Real-World Python & Final Project: Connect to APIs, work with JSON/CSV and SQLite databases, build a Flask web app, and launch a complete portfolio-ready final project on GitHub"
+  ],
+  "dailyTasks": [
+    {
+      "day": 1,
+      "title": "Setup and Your First Program",
+      "description": "Install Python 3 and VS Code, set up your environment, explore the Python REPL, and write your first scripts using print() and comments."
+    },
+    {
+      "day": 2,
+      "title": "Variables and Data Types",
+      "description": "Learn int, float, string, bool, how to store data in variables, naming rules, and dynamic typing through balance and profile exercises."
+    },
+    {
+      "day": 3,
+      "title": "Input, Output, and Formatting",
+      "description": "Use input(), type conversion with int(), float(), str(), and f-strings to build an interactive user profile script."
+    },
+    {
+      "day": 4,
+      "title": "Conditionals and Boolean Logic",
+      "description": "Master if, elif, else, comparison operators and logical operators, and build a grade calculator and age checker."
+    },
+    {
+      "day": 5,
+      "title": "Loops - For and While",
+      "description": "Learn for loops, while loops, break, continue, and range(), and solve summation, multiplication table, and pattern problems."
+    },
+    {
+      "day": 6,
+      "title": "Functions Basics",
+      "description": "Define and call functions, understand parameters, return values, and scope, and refactor previous code into reusable functions."
+    },
+    {
+      "day": 7,
+      "title": "Week 1 Project and Review",
+      "description": "Build a number guessing game and CLI calculator using all Week 1 concepts, solve 5 beginner exercises, and review notes."
+    },
+    {
+      "day": 8,
+      "title": "Strings Deep Dive",
+      "description": "Practice string slicing, indexing, and methods like split(), join(), replace(), strip(), upper(), and build a text analyzer."
+    },
+    {
+      "day": 9,
+      "title": "Lists and List Methods",
+      "description": "Create, slice, sort, append, extend, and pop from lists, work with nested lists, and solve list manipulation problems."
+    },
+    {
+      "day": 10,
+      "title": "Tuples and Sets",
+      "description": "Understand immutability with tuples, uniqueness with sets, and set operations like union, intersection, and difference."
+    },
+    {
+      "day": 11,
+      "title": "Dictionaries",
+      "description": "Work with key-value pairs, access, update, loop through, and nest dictionaries to build an in-memory contact book."
+    },
+    {
+      "day": 12,
+      "title": "Comprehensions and Iteration",
+      "description": "Master list, dictionary, and set comprehensions, and learn efficient iteration with enumerate() and zip()."
+    },
+    {
+      "day": 13,
+      "title": "Advanced Functions",
+      "description": "Learn lambda functions, map(), filter(), sorted() with key, and flexible functions using *args and **kwargs."
+    },
+    {
+      "day": 14,
+      "title": "Week 2 Project - CLI To-Do List Manager",
+      "description": "Build a complete To-Do List application with add, delete, mark complete, and view features using lists and dictionaries."
+    },
+    {
+      "day": 15,
+      "title": "Error Handling",
+      "description": "Learn try, except, else, finally, raising custom errors, and gracefully handle ValueError and FileNotFoundError."
+    },
+    {
+      "day": 16,
+      "title": "File Handling",
+      "description": "Read and write text files with open() and with contexts, use append mode, and process a log file to count words."
+    },
+    {
+      "day": 17,
+      "title": "Modules, Pip, and Virtual Environments",
+      "description": "Import standard library modules like math, random, and datetime, install packages with pip, and create virtual environments."
+    },
+    {
+      "day": 18,
+      "title": "OOP - Classes and Objects",
+      "description": "Learn class, __init__, self, attributes and methods, and model real-world entities like BankAccount or Student."
+    },
+    {
+      "day": 19,
+      "title": "OOP - Inheritance and Encapsulation",
+      "description": "Implement inheritance, super(), method overriding, private attributes, properties, and polymorphism."
+    },
+    {
+      "day": 20,
+      "title": "Decorators and Generators",
+      "description": "Understand first-class functions, create simple decorators for logging and timing, and use yield for memory-efficient generators."
+    },
+    {
+      "day": 21,
+      "title": "Week 3 Project - Personal Expense Tracker",
+      "description": "Build an expense tracker using OOP, error handling, and file storage to save, view, and categorize expenses persistently."
+    },
+    {
+      "day": 22,
+      "title": "Working with APIs and Requests",
+      "description": "Install requests, call REST APIs, handle JSON responses and status codes, and fetch live weather or currency data."
+    },
+    {
+      "day": 23,
+      "title": "Working with JSON and CSV Data",
+      "description": "Parse and write JSON and CSV files using the json and csv modules to clean and analyze a real dataset."
+    },
+    {
+      "day": 24,
+      "title": "Build a Simple Flask Web App",
+      "description": "Create a Flask app with routes, templates, and forms, and run a local development server to display dynamic data."
+    },
+    {
+      "day": 25,
+      "title": "Introduction to SQLite Databases",
+      "description": "Create tables, insert, query, update, and delete records using sqlite3 to store data in a relational database."
+    },
+    {
+      "day": 26,
+      "title": "Final Project - Build the Core",
+      "description": "Plan and build version 1 of your final project, such as an API-powered dashboard, automation script, or Flask web app with a database."
+    },
+    {
+      "day": 27,
+      "title": "Final Project - Polish and Test",
+      "description": "Add error handling, input validation, README documentation, test edge cases, refactor code, and push to GitHub."
+    },
+    {
+      "day": 28,
+      "title": "Review, Portfolio, and Next Steps",
+      "description": "Review all concepts with a self-test, publish your final project, document your learnings, and create a roadmap for the next 30 days."
+    }
+  ],
+  "metrics": [
+    "Complete all 28 daily tasks and maintain at least 2 hours of focused coding per day",
+    "Build and publish 4 weekly projects plus 1 final portfolio project on GitHub",
+    "Solve 50+ beginner to intermediate coding exercises covering loops, functions, and data structures",
+    "Write 1000+ lines of clean, documented Python code without copying tutorials verbatim",
+    "Score 80% or higher on a self-assessment covering variables, loops, functions, OOP, files, and APIs",
+    "Independently debug common errors like TypeError, ValueError, and IndexError by reading tracebacks",
+    "Explain core concepts such as lists vs tuples, functions, and classes to a beginner in simple words"
+  ],
+  "challenges": [
+    "Memorizing syntax instead of understanding logic, causing frustration and slow progress",
+    "Getting stuck on loops, nested data structures, and abstract OOP concepts like inheritance",
+    "Debugging cryptic error messages and spending hours on a single bug without progress",
+    "Tutorial hell - watching videos passively without writing enough code yourself",
+    "Losing motivation and consistency after the first week when concepts become harder",
+    "Information overload and distraction from too many resources, tools, and advanced topics"
+  ],
+  "approaches": "Motivational approach: Learn by building, not just watching. Follow the 80/20 rule and focus on the 20 percent of Python used 80 percent of the time. Commit to a daily streak of 2 focused hours using Pomodoro sessions of 25 minutes coding and 5 minutes break, track progress visibly with daily GitHub commits, and reward yourself after each weekly milestone. Share progress publicly in a community or on social media for accountability, treat mistakes as learning signals, and remember progress over perfection. When stuck for more than 30 minutes, take a break, read documentation, or ask for help instead of quitting. Celebrate small daily wins to build momentum all the way to Day 28."
+}
