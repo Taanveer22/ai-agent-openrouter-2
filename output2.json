@@ -1,0 +1,169 @@
+{
+  "milestones": [
+    "Week 1 (Days 1-7) - Foundations: Environment ready and fluent in variables, data types, input/output, conditionals, and loops; deliver first interactive CLI program on GitHub",
+    "Week 2 (Days 8-14) - Data Structures and Functions: Master lists, dicts, sets, strings, functions, comprehensions and error handling; deliver a functional Contact/Expense Manager CLI",
+    "Week 3 (Days 15-21) - Intermediate Python: File handling, JSON, modules, virtual environments, OOP and APIs; deliver a modular OOP Task Manager app with persistent JSON storage and live API data",
+    "Week 4 (Days 22-28) - Real-World and Portfolio: Pandas data analysis, automation scripts, testing/GitHub polish, and a complete capstone; publish portfolio-ready projects with READMEs"
+  ],
+  "dailyTasks": [
+    {
+      "day": 1,
+      "title": "Setup and First Program",
+      "description": "Install Python 3.12+, VS Code, and verify with python --version and pip --version in terminal. Create folder python-28-days, write hello.py that prints your name and your 28-day goal using print(), run it, and create your first GitHub repo."
+    },
+    {
+      "day": 2,
+      "title": "Variables and Data Types",
+      "description": "Learn int, float, str, bool, dynamic typing and type(). Create variables for a user profile (name, age, height, is_student), print them, and build a Celsius to Fahrenheit converter using variables."
+    },
+    {
+      "day": 3,
+      "title": "Input, Output and F-Strings",
+      "description": "Use input() and f-strings with number formatting. Build a personal introduction generator and a tip calculator that asks for bill, tip percent, and number of people, then prints a formatted receipt."
+    },
+    {
+      "day": 4,
+      "title": "Operators and Type Conversion",
+      "description": "Practice arithmetic, comparison, logical, and assignment operators plus int(), float(), str() conversion. Build a BMI calculator and simple interest calculator that handle user input correctly."
+    },
+    {
+      "day": 5,
+      "title": "Conditionals: if, elif, else",
+      "description": "Learn if, elif, else, nested conditions, and boolean logic. Build a grade checker (A-F), an age/category classifier, and a mini login simulation with correct/incorrect password handling."
+    },
+    {
+      "day": 6,
+      "title": "Loops: for and while",
+      "description": "Master for loops with range(), while loops, break, continue, and loop counters. Build a multiplication table generator, countdown timer, and a sum-of-digits program."
+    },
+    {
+      "day": 7,
+      "title": "Week 1 Review and Mini-Project",
+      "description": "Review your cheat sheet from Days 1-6 in 15 minutes, then build an interactive Number Guessing Game or Spending Tracker menu using input, conditionals, and loops. Push code to GitHub and mark Day 7 streak complete."
+    },
+    {
+      "day": 8,
+      "title": "Lists and Tuples",
+      "description": "Create, index, slice, and mutate lists; learn tuple immutability and methods like append(), pop(), sort(), and len(). Build a shopping list manager that adds, removes, and displays items."
+    },
+    {
+      "day": 9,
+      "title": "Dictionaries and Sets",
+      "description": "Learn dict creation, .get(), .keys(), .items(), loops over dicts, and set deduplication. Build a contact book and a word frequency counter from a sentence."
+    },
+    {
+      "day": 10,
+      "title": "String Manipulation Deep Dive",
+      "description": "Practice split(), join(), strip(), replace(), upper/lower, slicing, and the in operator. Build a text cleaner, palindrome checker, and simple email validator without regex."
+    },
+    {
+      "day": 11,
+      "title": "Functions: def, Parameters and Return",
+      "description": "Define functions with def, parameters, return values, and scope. Refactor Day 4 calculators into reusable functions and build a calculator with add, subtract, multiply, and divide functions."
+    },
+    {
+      "day": 12,
+      "title": "Comprehensions and Advanced Functions",
+      "description": "Learn lambda, default arguments, *args and **kwargs basics, and list/dict comprehensions. Use comprehensions to filter even numbers, clean names, and extract prices over a threshold from a list."
+    },
+    {
+      "day": 13,
+      "title": "Error Handling and Debugging",
+      "description": "Use try/except/finally for ValueError and ZeroDivisionError, read tracebacks bottom-up, and debug with print statements and VS Code breakpoints. Harden your calculator so invalid input never crashes the program."
+    },
+    {
+      "day": 14,
+      "title": "Week 2 Project: Contact and Expense Manager CLI",
+      "description": "Combine lists, dicts, functions, loops, and error handling to build a Contact/Expense Manager CLI to add, view, search, and delete entries. Push to GitHub, add a README, and complete a 10-question self-check."
+    },
+    {
+      "day": 15,
+      "title": "File Handling with TXT and CSV",
+      "description": "Learn open(), read/write/append modes, the with statement, and the csv module. Upgrade the Week 2 manager to save to and load from expenses.csv or contacts.csv automatically."
+    },
+    {
+      "day": 16,
+      "title": "Modules, Imports and Virtual Environments",
+      "description": "Use math, random, and datetime modules, create a virtual environment with python -m venv venv, activate it, pip install a package, and save requirements.txt. Split code into main.py and utils.py."
+    },
+    {
+      "day": 17,
+      "title": "JSON and APIs with requests",
+      "description": "Learn json.load/dump and requests.get(). Call a free public API such as Open-Meteo for weather or JSONPlaceholder for posts, parse the JSON response, and build a weather CLI that prints live data for a city."
+    },
+    {
+      "day": 18,
+      "title": "OOP I: Classes and Objects",
+      "description": "Learn class, __init__, self, attributes, and methods. Model BankAccount and Person classes, create objects, and convert simple dict records into class instances with methods like deposit and withdraw."
+    },
+    {
+      "day": 19,
+      "title": "OOP II: Inheritance and Special Methods",
+      "description": "Learn inheritance, super(), __str__, and simple encapsulation with properties. Build a Person to Student hierarchy and a Task class with a clean string representation."
+    },
+    {
+      "day": 20,
+      "title": "Standard Library and Automation Practice",
+      "description": "Practice pathlib, collections.Counter, random, and datetime for real tasks. Build a secure password generator and a file organizer script that sorts a test folder by file extension."
+    },
+    {
+      "day": 21,
+      "title": "Week 3 Project: OOP Task Manager with JSON Persistence",
+      "description": "Build the Week 3 project: an OOP Task Manager CLI with categories, due dates, JSON persistence, and file handling. Test adding/completing tasks, push v1.0 to GitHub, and tag the release."
+    },
+    {
+      "day": 22,
+      "title": "Introduction to Pandas for Data Analysis",
+      "description": "Install pandas, create Series and DataFrame objects, load a CSV, and use head(), describe(), info(), and filtering. Analyze a sample sales/students dataset and write down 3 initial insights."
+    },
+    {
+      "day": 23,
+      "title": "Data Cleaning and Visualization",
+      "description": "Handle missing values, sort, groupby, and filter a DataFrame, then create 2 matplotlib charts (bar and line) and save them as PNG files. Write 3 data-driven conclusions in a notes file."
+    },
+    {
+      "day": 24,
+      "title": "Automation Scripts with pathlib and os",
+      "description": "Use pathlib, os, and shutil to automate repetitive work. Build a bulk file renamer and a folder organizer/report generator that scans a folder and creates a summary text file."
+    },
+    {
+      "day": 25,
+      "title": "GitHub, Testing and Code Quality",
+      "description": "Polish GitHub repos with clear README, setup instructions, and demo output. Add basic tests with assert or pytest for core functions, format code consistently, and document functions with docstrings."
+    },
+    {
+      "day": 26,
+      "title": "Capstone: Plan and Build Core Features",
+      "description": "Choose your capstone: automation tool, API dashboard, or data analyzer. Freeze an MVP feature list, sketch pseudocode and file structure, create the repo, and implement the core working logic end-to-end."
+    },
+    {
+      "day": 27,
+      "title": "Capstone: Polish, Test and Refactor",
+      "description": "Add file/API/OOP features from Week 3, complete error handling, test edge cases like empty input and missing files, refactor repeated code into functions, and add tests for critical features."
+    },
+    {
+      "day": 28,
+      "title": "Publish Portfolio and Plan Next Steps",
+      "description": "Finish README with installation, usage, features, and demo, push final capstone to GitHub portfolio, do a full 28-day retrospective (what you learned, hardest topic, best project), and plan next 30 days: Flask, SQL, or deeper pandas. Celebrate and share your portfolio."
+    }
+  ],
+  "metrics": [
+    "Daily completion: 25-28 of 28 days completed, minimum 60 minutes of active coding per day with never-zero 20-minute fallback days tracked",
+    "Code volume: 60+ scripts/exercises created and committed, with at least 30 small practice problems solved from scratch",
+    "Concept mastery: 80% or higher on self-quizzes for variables/loops (Week 1), data structures/functions (Week 2), and OOP/files/APIs (Week 3)",
+    "Projects shipped: 4 public GitHub projects - Week 1 game/tracker, Week 2 manager CLI, Week 3 OOP Task Manager, Week 4 capstone",
+    "Capstone quality: Capstone runs by following README on a clean setup, handles invalid input without crashing, and includes tests and documented functions",
+    "Explain-it test: Can explain variables, loops, functions, OOP, and APIs aloud for 2 minutes each without notes by Day 28",
+    "Portfolio readiness: GitHub profile with pinned repos, READMEs with demo output, and a written 28-day learning retrospective"
+  ],
+  "challenges": [
+    "Setup friction: Python not found in PATH, VS Code or pip errors on Day 1 - Mitigation: reinstall with Add to PATH checked, verify versions immediately, use an online REPL temporarily if local setup blocks progress",
+    "Tutorial hell and passive learning: watching videos without coding creates false confidence - Mitigation: enforce 20 minutes learn, 50 minutes code rule, close the tutorial and type every example yourself",
+    "Forgetting previous topics: syntax fades between weeks - Mitigation: 10-minute daily review, keep a personal cheat sheet and error log, refactor old code with new concepts weekly",
+    "Debugging frustration: long tracebacks and stuck bugs kill motivation - Mitigation: read the last traceback line first, use print debugging and breakpoints, shrink the problem, apply a 25-minute timer before searching for hints",
+    "Inconsistent time and missed days: busy schedule breaks the streak - Mitigation: fix a daily calendar slot, use Pomodoro 25/5 sessions, allow buffer catch-ups on Days 7, 14, 21, and 28",
+    "Week 3 abstraction jump: OOP, JSON, and APIs feel harder than basics - Mitigation: learn with tiny concrete examples first, use analogies, and only then integrate them into the project",
+    "Project scope creep, especially the capstone: trying to build too much in 3 days - Mitigation: define a minimum viable product on Day 26 morning, freeze features, and prioritize a working polished core over extra features"
+  ],
+  "approaches": "Motivational Approach: Anchor learning to a fixed daily 60-90 minute block and use Pomodoro 25 minutes focus + 5 minutes break to keep energy high. Track progress visibly with a 28-day streak calendar and GitHub commits - do not break the chain, but use the never-zero rule on busy days (minimum 20 minutes of review or one small exercise). Learn by building: every concept ends with code you create yourself, and every week ends with a shipped mini-project to create momentum. Set a small weekly reward for completing Days 7, 14, 21, and 28 milestones. Create accountability by sharing progress publicly on Days 7, 14, 21, and 28 (GitHub push plus a short post/note on what you built and learned). End each week with a 15-minute retrospective: note wins, hardest bug, and one fix for next week. When motivation dips, return to your Day 1 why statement, re-run a favorite working project, and shrink the next task to a 20-minute win."
+}
