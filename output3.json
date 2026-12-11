@@ -1,0 +1,97 @@
+{
+  "milestones": [
+    "Day 4 Checkpoint: Logic Foundation - Confidently use if/else statements and for/while loops to solve 15+ logic problems, including FizzBuzz and a number guessing game, without referencing tutorials.",
+    "Week 1 Milestone (Day 7): Python Fundamentals - Independently write scripts using variables, data types, conditionals, loops, lists, dictionaries, and functions. Complete 3 mini-projects: Calculator, Number Guessing Game, and To-Do List CLI, and push Week 1 code to GitHub.",
+    "Week 2 Milestone (Day 10): Intermediate Python - Understand and apply OOP concepts including classes, inheritance, and modules, plus error handling and file handling, to structure code like a real developer.",
+    "Final Milestone (Day 14): Portfolio Project - Build, polish, document, and publish a complete real-world project on GitHub (e.g., Expense Tracker, Password Manager, or API-based app) with a professional README, clean code, and error handling."
+  ],
+  "dailyTasks": [
+    {
+      "day": 1,
+      "title": "Setup and First Steps",
+      "description": "Install Python 3.12+, VS Code, and create a python-14-days folder with daily subfolders. Learn print(), input(), variables, and comments. Build: 1) Personal intro script, 2) Age calculator, 3) Two-number adder with user input. Goal: Run your first script end-to-end. Time: 2 hours."
+    },
+    {
+      "day": 2,
+      "title": "Data Types, Operators, and F-Strings",
+      "description": "Master int, float, str, bool, arithmetic operators, type conversion with int()/float()/str(), and f-strings. Build: BMI calculator, tip and bill splitter, and a formatted receipt generator. Complete 8 operator exercises. Time: 2-2.5 hours."
+    },
+    {
+      "day": 3,
+      "title": "Conditionals and Logic",
+      "description": "Learn if, elif, else, comparison operators (==, !=, >, <), and logical operators (and, or, not). Build: Grade calculator, login validator, and Rock-Paper-Scissors single round game. Solve 10 conditional logic problems. Time: 2-2.5 hours."
+    },
+    {
+      "day": 4,
+      "title": "Loops Mastery",
+      "description": "Master for loops, while loops, range(), break, and continue. Build: Multiplication table generator, countdown timer, and number guessing game with loop feedback. Solve 10 loop challenges including FizzBuzz. Time: 2.5 hours."
+    },
+    {
+      "day": 5,
+      "title": "Lists and Tuples",
+      "description": "Learn lists and tuples: indexing, slicing, append(), insert(), remove(), pop(), sort(), and len(). Build: Shopping list manager and student marks analyzer using loops. Complete 10 list manipulation exercises. Time: 2.5 hours."
+    },
+    {
+      "day": 6,
+      "title": "Dictionaries, Sets, and Comprehensions",
+      "description": "Learn dictionaries and sets: key-value access, .get(), .keys(), .items(), update(), and set operations. Practice list/dict comprehensions. Build: Contact book and word frequency counter for a paragraph. Time: 2.5 hours."
+    },
+    {
+      "day": 7,
+      "title": "Functions and Week 1 Project",
+      "description": "Learn functions: def, parameters, return values, default arguments, *args/**kwargs, and scope. Refactor Day 1-6 code into functions. WEEK 1 PROJECT: Build a complete To-Do List CLI app with add/view/delete features using lists and functions. Review the week and push code to GitHub. Time: 3 hours."
+    },
+    {
+      "day": 8,
+      "title": "Strings Deep Dive and Error Handling",
+      "description": "Deep dive into strings: .upper(), .split(), .join(), .strip(), .replace(), slicing, and formatting. Master try/except error handling for ValueError and ZeroDivisionError. Build: Password strength checker and a safe calculator that never crashes on bad input. Time: 2.5 hours."
+    },
+    {
+      "day": 9,
+      "title": "OOP Basics - Classes and Objects",
+      "description": "Learn OOP basics: class, __init__, self, attributes, and methods. Convert a procedural script into a class-based version. Build: BankAccount class with deposit/withdraw methods and a Car class. Focus on why OOP helps organize real code. Time: 2.5-3 hours."
+    },
+    {
+      "day": 10,
+      "title": "Advanced OOP, Modules, and Pip",
+      "description": "Advance OOP with inheritance, super(), class variables, and __str__. Learn modules: import math/random/os, pip install, and virtual environments. Build: Animal hierarchy project and a random password generator using the random module. Time: 3 hours."
+    },
+    {
+      "day": 11,
+      "title": "File Handling with TXT, CSV, and JSON",
+      "description": "Master file handling: open(), read(), write(), with statement, pathlib, and working with .txt, .csv, and .json files. Build: Expense logger that saves data to JSON and a CSV marks report generator. Learn to load and save persistent data. Time: 2.5-3 hours."
+    },
+    {
+      "day": 12,
+      "title": "Pythonic Advanced Concepts",
+      "description": "Learn Pythonic advanced tools: list/dict comprehensions mastery, lambda functions, map(), filter(), sorted() with key, and an introduction to decorators. Refactor old projects to be cleaner and shorter. Solve 10 advanced exercises. Time: 2.5 hours."
+    },
+    {
+      "day": 13,
+      "title": "Final Project Build Day - MVP",
+      "description": "FINAL PROJECT BUILD DAY: Choose one project - Expense Tracker CLI, Password Manager, Quiz App, or API Weather App using requests. Plan features on paper, build MVP with functions/classes/file storage, test edge cases, and fix bugs. No new tutorials today, only building. Time: 3-4 hours."
+    },
+    {
+      "day": 14,
+      "title": "Final Project Polish, GitHub Launch, and Review",
+      "description": "FINAL PROJECT POLISH AND LAUNCH: Add error handling, input validation, and clean code comments. Write a professional README, initialize Git, and push final project plus all daily work to GitHub. Do a 60-minute self-test, review weak areas, and create your next 30-day roadmap (e.g., APIs, Flask, or automation). Celebrate completion. Time: 3 hours."
+    }
+  ],
+  "metrics": [
+    "Completion Rate: Complete at least 12 of 14 daily tasks (85%+ consistency) with 2-3 hours of focused practice per day",
+    "Coding Volume: Solve 70+ practice problems and write 500+ lines of original code across the 14 days",
+    "Project Portfolio: Deliver 3 Week 1 mini-projects and 1 polished Week 2 final project uploaded to GitHub with README files",
+    "Knowledge Test: Score 80%+ on a self-assessment covering loops, functions, dictionaries, OOP, and file handling without external help",
+    "Independence Metric: By Day 14, debug common errors (NameError, TypeError, IndexError, ValueError) using tracebacks and print debugging without tutorials",
+    "Retention Metric: On Day 14, explain core concepts (functions, OOP, dictionaries, loops) aloud in 2 minutes each as if teaching a beginner"
+  ],
+  "challenges": [
+    "Day 3-5 Motivation Dip: Concepts get harder and novelty fades, risk of quitting or falling into tutorial hell (watching without coding)",
+    "Debugging Frustration: Frequent SyntaxError, IndentationError, and logic bugs leading to feeling stuck and overwhelmed",
+    "Information Overload: Trying to learn too many libraries and frameworks instead of mastering core fundamentals first",
+    "OOP Abstraction Barrier: Classes and inheritance on Days 9-10 feel abstract and are hard to apply initially",
+    "Environment Issues: Python, pip, and VS Code setup problems wasting valuable learning time on Day 1 and Day 10",
+    "Inconsistent Practice: Missing a day breaks momentum and makes catching up feel overwhelming, leading to dropout"
+  ],
+  "approaches": "Motivational Approach - The 2-Hour Build-First System: 1) Daily Non-Negotiable Block: Study at the same time daily for 2-3 hours using Pomodoro (25 min focus, 5 min break) with phone on Do Not Disturb. 2) Code Before Watching: Limit tutorials to 30% of time and coding practice to 70%; never end a day without running code. 3) Visible Streak Tracker: Mark an X on a calendar or GitHub contribution graph daily - do not break the chain, and if you miss a day, do a 30-minute catch-up next morning instead of quitting. 4) Small Wins and Rewards: Celebrate each mini-project with a reward (favorite food, episode, walk) and share progress publicly on Day 1, Day 7, and Day 14 for accountability. 5) The 20-Minute Rule: If stuck, struggle productively for 20 minutes, then check documentation or hints - asking for help is a skill, not failure. 6) 5-Minute Reflection Journal: End each day writing what you built, one bug you fixed, and tomorrow's first task to remove friction. 7) Identity Shift: Remind yourself daily - I am a builder who ships code daily, not just a learner watching videos."
+}
