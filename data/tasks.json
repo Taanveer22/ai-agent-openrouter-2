@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1797263900828-0-1797263900828",
+    "goalId": "1797263900828",
+    "day": 1,
+    "title": "Setup and Your First Program",
+    "description": "Install Python 3 and VS Code, set up your environment, run print('Hello World'), and learn how to execute .py files from the terminal. Spend 60-90 minutes practicing.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-1-1797263900828",
+    "goalId": "1797263900828",
+    "day": 2,
+    "title": "Variables and Data Types",
+    "description": "Learn integers, floats, strings, and booleans. Practice variable assignment, type(), and conversion with int(), float(), and str(). Create 5 small practice programs.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-2-1797263900828",
+    "goalId": "1797263900828",
+    "day": 3,
+    "title": "Input, Output and Operators",
+    "description": "Learn input(), f-strings for formatting, arithmetic operators + - * / // % **, and comparison and logical operators. Build a simple calculator and age checker.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-3-1797263900828",
+    "goalId": "1797263900828",
+    "day": 4,
+    "title": "Conditionals",
+    "description": "Master if, elif, else and nested conditions with boolean logic. Build a grade calculator, login checker, and number classifier program.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-4-1797263900828",
+    "goalId": "1797263900828",
+    "day": 5,
+    "title": "Loops",
+    "description": "Learn for loops, while loops, range(), break, and continue. Practice with a multiplication table, countdown timer, and sum of numbers program.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-5-1797263900828",
+    "goalId": "1797263900828",
+    "day": 6,
+    "title": "Lists, Tuples, and Sets",
+    "description": "Create, access, slice, append, remove, and sort lists. Learn tuple immutability and set uniqueness. Build a shopping list program.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-6-1797263900828",
+    "goalId": "1797263900828",
+    "day": 7,
+    "title": "Dictionaries and Week 1 Project",
+    "description": "Learn dictionaries, keys, values, and methods. Then build Project 1: a CLI To-Do List or Expense Tracker using lists and dictionaries. Test all features.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-7-1797263900828",
+    "goalId": "1797263900828",
+    "day": 8,
+    "title": "Functions",
+    "description": "Define functions with def, parameters, arguments, and return values. Learn default arguments, *args, and **kwargs. Refactor Week 1 code into functions.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-8-1797263900828",
+    "goalId": "1797263900828",
+    "day": 9,
+    "title": "Advanced Functions",
+    "description": "Understand local vs global scope, lambda functions, and docstrings. Practice simple recursion with factorial and Fibonacci numbers.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-9-1797263900828",
+    "goalId": "1797263900828",
+    "day": 10,
+    "title": "Strings Deep Dive",
+    "description": "Master indexing, slicing, and methods like upper(), lower(), split(), join(), replace(), strip(), and find(). Build a password strength checker.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-10-1797263900828",
+    "goalId": "1797263900828",
+    "day": 11,
+    "title": "File Handling",
+    "description": "Learn to open, read, write, and append files using the with statement. Build a diary/journal app that saves entries to a text file.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-11-1797263900828",
+    "goalId": "1797263900828",
+    "day": 12,
+    "title": "Error Handling and Modules",
+    "description": "Use try, except, and finally for error handling. Import standard modules math, random, datetime, and os. Build a number guessing game with random.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-12-1797263900828",
+    "goalId": "1797263900828",
+    "day": 13,
+    "title": "OOP Basics",
+    "description": "Learn classes, objects, __init__, attributes, and methods. Understand self. Create Person and Student classes with practical examples.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-13-1797263900828",
+    "goalId": "1797263900828",
+    "day": 14,
+    "title": "OOP Advanced and Week 2 Project",
+    "description": "Learn inheritance and dunder methods. Build Project 2: a Contact Book or Quiz App using classes and file storage to save data permanently.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-14-1797263900828",
+    "goalId": "1797263900828",
+    "day": 15,
+    "title": "Libraries, pip and Virtual Environments",
+    "description": "Learn pip install, virtual environments with venv, and how to read documentation. Install and explore requests and pandas libraries.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-15-1797263900828",
+    "goalId": "1797263900828",
+    "day": 16,
+    "title": "Working with APIs",
+    "description": "Use requests to call a public API such as weather or jokes API. Parse JSON responses, check status codes, and display formatted data to the user.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-16-1797263900828",
+    "goalId": "1797263900828",
+    "day": 17,
+    "title": "Data Handling with Pandas",
+    "description": "Load a CSV file with pandas, explore DataFrame basics head(), describe(), filtering and grouping. Create a simple summary analysis of a dataset.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-17-1797263900828",
+    "goalId": "1797263900828",
+    "day": 18,
+    "title": "Debugging, Testing and Best Practices",
+    "description": "Learn print debugging and using a debugger, write simple assert tests, follow PEP8 style, organize code into modules, and add comments and docstrings.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-18-1797263900828",
+    "goalId": "1797263900828",
+    "day": 19,
+    "title": "Final Project Planning",
+    "description": "Choose your final project idea e.g. Personal Finance Tracker, Weather App, or Task Manager with files. Sketch features, create a task list, and design the project structure.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-19-1797263900828",
+    "goalId": "1797263900828",
+    "day": 20,
+    "title": "Final Project Build",
+    "description": "Implement core features using functions, OOP, file handling, and APIs. Test edge cases, fix bugs iteratively, and spend 2-3 focused hours building.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  },
+  {
+    "id": "1797263900828-20-1797263900828",
+    "goalId": "1797263900828",
+    "day": 21,
+    "title": "Polish, Portfolio and Review",
+    "description": "Finalize your project with a README including instructions, push all 3 projects to GitHub, review notes, solve mixed revision exercises, and create your next 30-day learning roadmap.",
+    "completed": false,
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  }
+]

@@ -1,0 +1,145 @@
+[
+  {
+    "goalText": "learn python",
+    "durationDays": "21 days",
+    "plan": {
+      "milestones": [
+        "Week 1 Milestone (Days 1-7): Master Python fundamentals - variables, data types, conditionals, loops, and data structures. Complete Project 1: CLI To-Do List or Expense Tracker.",
+        "Week 2 Milestone (Days 8-14): Master intermediate Python - functions, file handling, error handling, modules, and OOP. Complete Project 2: Contact Book or Quiz App with file storage.",
+        "Week 3 Milestone (Days 15-21): Apply Python practically - pip, APIs, pandas, debugging, and best practices. Complete Final Project and publish it on GitHub with README.",
+        "Day 3 Checkpoint: Can write interactive programs using input, output, operators, and f-strings without referencing notes.",
+        "Day 10 Checkpoint: Can build modular programs using functions, strings, and files independently.",
+        "Day 21 Final Milestone: Have a public GitHub portfolio with 3 projects and the ability to solve beginner Python problems independently."
+      ],
+      "dailyTasks": [
+        {
+          "day": 1,
+          "title": "Setup and Your First Program",
+          "description": "Install Python 3 and VS Code, set up your environment, run print('Hello World'), and learn how to execute .py files from the terminal. Spend 60-90 minutes practicing."
+        },
+        {
+          "day": 2,
+          "title": "Variables and Data Types",
+          "description": "Learn integers, floats, strings, and booleans. Practice variable assignment, type(), and conversion with int(), float(), and str(). Create 5 small practice programs."
+        },
+        {
+          "day": 3,
+          "title": "Input, Output and Operators",
+          "description": "Learn input(), f-strings for formatting, arithmetic operators + - * / // % **, and comparison and logical operators. Build a simple calculator and age checker."
+        },
+        {
+          "day": 4,
+          "title": "Conditionals",
+          "description": "Master if, elif, else and nested conditions with boolean logic. Build a grade calculator, login checker, and number classifier program."
+        },
+        {
+          "day": 5,
+          "title": "Loops",
+          "description": "Learn for loops, while loops, range(), break, and continue. Practice with a multiplication table, countdown timer, and sum of numbers program."
+        },
+        {
+          "day": 6,
+          "title": "Lists, Tuples, and Sets",
+          "description": "Create, access, slice, append, remove, and sort lists. Learn tuple immutability and set uniqueness. Build a shopping list program."
+        },
+        {
+          "day": 7,
+          "title": "Dictionaries and Week 1 Project",
+          "description": "Learn dictionaries, keys, values, and methods. Then build Project 1: a CLI To-Do List or Expense Tracker using lists and dictionaries. Test all features."
+        },
+        {
+          "day": 8,
+          "title": "Functions",
+          "description": "Define functions with def, parameters, arguments, and return values. Learn default arguments, *args, and **kwargs. Refactor Week 1 code into functions."
+        },
+        {
+          "day": 9,
+          "title": "Advanced Functions",
+          "description": "Understand local vs global scope, lambda functions, and docstrings. Practice simple recursion with factorial and Fibonacci numbers."
+        },
+        {
+          "day": 10,
+          "title": "Strings Deep Dive",
+          "description": "Master indexing, slicing, and methods like upper(), lower(), split(), join(), replace(), strip(), and find(). Build a password strength checker."
+        },
+        {
+          "day": 11,
+          "title": "File Handling",
+          "description": "Learn to open, read, write, and append files using the with statement. Build a diary/journal app that saves entries to a text file."
+        },
+        {
+          "day": 12,
+          "title": "Error Handling and Modules",
+          "description": "Use try, except, and finally for error handling. Import standard modules math, random, datetime, and os. Build a number guessing game with random."
+        },
+        {
+          "day": 13,
+          "title": "OOP Basics",
+          "description": "Learn classes, objects, __init__, attributes, and methods. Understand self. Create Person and Student classes with practical examples."
+        },
+        {
+          "day": 14,
+          "title": "OOP Advanced and Week 2 Project",
+          "description": "Learn inheritance and dunder methods. Build Project 2: a Contact Book or Quiz App using classes and file storage to save data permanently."
+        },
+        {
+          "day": 15,
+          "title": "Libraries, pip and Virtual Environments",
+          "description": "Learn pip install, virtual environments with venv, and how to read documentation. Install and explore requests and pandas libraries."
+        },
+        {
+          "day": 16,
+          "title": "Working with APIs",
+          "description": "Use requests to call a public API such as weather or jokes API. Parse JSON responses, check status codes, and display formatted data to the user."
+        },
+        {
+          "day": 17,
+          "title": "Data Handling with Pandas",
+          "description": "Load a CSV file with pandas, explore DataFrame basics head(), describe(), filtering and grouping. Create a simple summary analysis of a dataset."
+        },
+        {
+          "day": 18,
+          "title": "Debugging, Testing and Best Practices",
+          "description": "Learn print debugging and using a debugger, write simple assert tests, follow PEP8 style, organize code into modules, and add comments and docstrings."
+        },
+        {
+          "day": 19,
+          "title": "Final Project Planning",
+          "description": "Choose your final project idea e.g. Personal Finance Tracker, Weather App, or Task Manager with files. Sketch features, create a task list, and design the project structure."
+        },
+        {
+          "day": 20,
+          "title": "Final Project Build",
+          "description": "Implement core features using functions, OOP, file handling, and APIs. Test edge cases, fix bugs iteratively, and spend 2-3 focused hours building."
+        },
+        {
+          "day": 21,
+          "title": "Polish, Portfolio and Review",
+          "description": "Finalize your project with a README including instructions, push all 3 projects to GitHub, review notes, solve mixed revision exercises, and create your next 30-day learning roadmap."
+        }
+      ],
+      "metrics": [
+        "Complete all 21 daily tasks (21/21 checklist completed)",
+        "Study consistency: 1-2 focused hours per day for at least 18 out of 21 days",
+        "Build and run 3 portfolio projects: Week 1 CLI app, Week 2 OOP app, and Week 3 final project",
+        "Solve at least 30-40 small coding exercises across loops, functions, and data structures",
+        "Final project uploaded to GitHub with README, clean code, and working features",
+        "Self-assessment on Day 21: Can explain and implement variables, loops, functions, OOP, file handling, and API calls without following a tutorial",
+        "Programs handle invalid input and exceptions gracefully without crashing"
+      ],
+      "challenges": [
+        "Environment setup issues on Day 1 causing frustration and delays",
+        "Frequent syntax errors and feeling stuck while debugging code",
+        "Inconsistency and losing motivation after completing Week 1",
+        "Information overload from trying to learn too many libraries too fast in Week 3",
+        "Abstract concepts like OOP, scope, and recursion being difficult to grasp initially",
+        "Comparing progress to experienced developers and feeling overwhelmed",
+        "Time management challenges balancing daily learning with work or study"
+      ],
+      "approaches": "Use a streak-based habit system: study at the same time daily for 60-90 minutes using Pomodoro 25 minutes on / 5 minutes break, track progress on a visible 21-day calendar, and celebrate small wins after each project with a reward. Learn in public by posting daily progress, follow the 80/20 rule focusing on practical coding over theory, revise for 10 minutes before learning a new topic, and if stuck for more than 20 minutes take a break, review notes, or check documentation/community instead of quitting."
+    },
+    "status": "active",
+    "id": "1797263900828",
+    "createdAt": "2026-12-14T15:58:20.828Z"
+  }
+]
